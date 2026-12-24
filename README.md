@@ -16,7 +16,7 @@ Kokuto の開発ワークフロー集。
 | `kokuto-mode` | 入口。タスク→ワークフロー振り分け（判定の正規） |
 | `kokuto-help` | どのスキルを使うか相談、次に送るプロンプト案 |
 | `planning` | grilling で計画を一括合意 |
-| `github-issue-create` | issue 化すべきかの判断から issue 本文作成まで |
+| `issue-create-by-github` | issue 化すべきかの判断から issue 本文作成まで |
 | `issue-workflow` | 既存 issue 1件をブランチから PR まで進める統括 |
 | `tdd-workflow` | List→Red→Green→Refactor→Commit の統括（バグ修正の軽量版含む） |
 | `test-coding` | テスト観点洗い出しから失敗するテスト（Red）の実装まで |

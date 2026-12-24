@@ -1,11 +1,11 @@
 ---
-name: github-issue-create
+name: issue-create-by-github
 description: >
   「issue 作って」「これ issue にすべき？」と言われたとき、issue 化すべきか判断し、
   定型フォーマットで本文を組み立て、承認を得て gh CLI で作成する。実行は issue-workflow。
 ---
 
-# github-issue-create
+# issue-create-by-github
 issue の作成だけを担当する。
 - 作成・コメント前に承認を得る（外部公開。AGENTS.md 承認モデル）
 - **作成して終わり、同じやり取りで実装に着手しない**（続行が明示された場合のみ、宣言して `issue-workflow` を起動）
