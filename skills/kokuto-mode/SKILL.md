@@ -21,12 +21,12 @@ flowchart TD
     B -- "レビューのみ" --> B1["AGENTS.md 独立レビュー手順"]
     B -- "再発防止のみ" --> B2["AGENTS.md 再発防止手順"]
     B -- "違う" --> C{"新規で記録のみ？"}
-    C -- "はい" --> C1["github-issue-create"]
+    C -- "はい" --> C1["issue-create-by-github"]
     C -- "いいえ" --> P{"計画合意済み？（ノートの合意状態）"}
     P -- "未計画" --> P1["planning で一括合意"] --> D
     P -- "合意済み" --> D{"対象は？（上から優先）"}
     D -- "既存 issue／PR・CI のみ" --> D1["issue-workflow"]
-    D -- "新規で実装まで" --> D2["github-issue-create 後、続行を宣言して issue-workflow"]
+    D -- "新規で実装まで" --> D2["issue-create-by-github 後、続行を宣言して issue-workflow"]
     D -- "バグ修正（issue なし）" --> D3["tdd-workflow 軽量版"]
     D -- "テスト駆動／リファクタ" --> D4["tdd-workflow"]
     D -- "失敗テストだけ" --> D5["test-coding"]

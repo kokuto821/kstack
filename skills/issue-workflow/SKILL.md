@@ -2,7 +2,7 @@
 name: issue-workflow
 description: >
   「issue #N を進めて」「この issue を実装して PR まで」と言われたとき、既存 issue 1件を
-  ブランチから PR まで進める統括。issue 新規作成は github-issue-create、マージはユーザー。
+  ブランチから PR まで進める統括。issue 新規作成は issue-create-by-github、マージはユーザー。
 ---
 
 # issue-workflow
