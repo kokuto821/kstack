@@ -10,7 +10,7 @@
 
 ## 優先順位
 
-1. プロジェクト側の好み記法設定（`preferences` で配置したもの）
+1. プロジェクト直下 `.kstack-preferences.yaml`（`preferences` で配置。記法項目のみ有効）
 2. `common-rules/` の汎用原則
 3. 言語・フレームワークの慣用
 
