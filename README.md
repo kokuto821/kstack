@@ -22,6 +22,6 @@ Kokuto の開発ワークフロー集。
 | `test-coding` | テスト観点洗い出しから失敗するテスト（Red）の実装まで |
 | `coding` | 実装委譲先の単一入口 |
 | `hikitsugi` | 新チャットで再開できる引き継ぎメモを作成 |
-| `quality/lint` | lint 実行と機械判定項目の確認 |
-| `quality/review` | 独立レビュー（観点は `quality/rules/`） |
-| `quality/preferences` | 好み記法設定の雛形。実行・適用はプロジェクト側 |
+| `lint` | lint 実行と機械判定項目の確認 |
+| `review` | 独立レビュー（観点は `quality/rules/`） |
+| `preferences` | 好み記法設定の雛形。実行・適用はプロジェクト側 |

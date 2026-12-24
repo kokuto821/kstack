@@ -18,8 +18,8 @@ flowchart TD
     A -- "引き継ぎ" --> A1["hikitsugi"]
     A -- "相談" --> A2["kokuto-help"]
     A -- "違う" --> B{"レビューのみ／lintのみ／再発防止のみ？"}
-    B -- "レビューのみ" --> B1["quality/review"]
-    B -- "lintのみ" --> B3["quality/lint"]
+    B -- "レビューのみ" --> B1["review"]
+    B -- "lintのみ" --> B3["lint"]
     B -- "再発防止のみ" --> B2["AGENTS.md 再発防止手順"]
     B -- "違う" --> C{"新規で記録のみ？"}
     C -- "はい" --> C1["issue-create-by-github"]
