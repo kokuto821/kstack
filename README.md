@@ -1,7 +1,7 @@
 # kstack
 Kokuto の開発ワークフロー集。
 - 範囲: 計画（`planning` の grilling で一括合意）→ 実行 → 検証を kstack 内で完結させる
-- 形式: `AGENTS.md` + `skills/` のみ。詳細は `AGENTS.md`。優先順位は kstack > pstack、承認は不可逆・外部公開のみ
+- 形式: `AGENTS.md` + `skills/` + `quality/`。詳細は `AGENTS.md`。優先順位は kstack > pstack、承認は不可逆・外部公開のみ
 
 ## 使い方
 
@@ -22,3 +22,6 @@ Kokuto の開発ワークフロー集。
 | `test-coding` | テスト観点洗い出しから失敗するテスト（Red）の実装まで |
 | `coding` | 実装委譲先の単一入口 |
 | `hikitsugi` | 新チャットで再開できる引き継ぎメモを作成 |
+| `quality/lint` | lint 実行と機械判定項目の確認 |
+| `quality/review` | 独立レビュー（観点は `quality/rules/`） |
+| `quality/preferences` | 好み記法設定の雛形。実行・適用はプロジェクト側 |
