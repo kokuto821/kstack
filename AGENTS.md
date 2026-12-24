@@ -1,5 +1,5 @@
 # kstack
-Kokuto の開発ワークフロー集。構成は4部: 本ファイル（共通基盤: 掟・共通手順・規約）、`kokuto-mode`（入口・振り分け判定）、skills（ワークフロー／部品）、`common-principles/`（lint・レビュー・汎用規約・好み記法設定）。
+Kokuto の開発ワークフロー集。構成は4部: 本ファイル（共通基盤: 掟・共通手順・規約）、`kokuto-mode`（入口・振り分け判定）、skills（ワークフロー／部品）、`common-rules/`（lint・レビュー・汎用規約・好み記法設定）。
 - 完結の単位は AGENTS.md 込みの全体で、スキル単体のコピーは想定しない
 
 ## 掟
@@ -11,14 +11,14 @@ Kokuto の開発ワークフロー集。構成は4部: 本ファイル（共通�
 ## 単体完結と任意の強化
 
 - 完結範囲: 計画・issue 駆動・TDD 統括・PR 作成・CI 確認・独立レビュー・バグ修正の回帰テスト
-- 優先順位は kstack > pstack。kstack の手順を優先し、不足分だけ pstack（`/correct`・`/interrogate`・opening-a-pr / babysit・`/tdd`）で補う。必須依存にはしない。lint・レビュー・汎用規約は `common-principles/` が実物
+- 優先順位は kstack > pstack。kstack の手順を優先し、不足分だけ pstack（`/correct`・`/interrogate`・opening-a-pr / babysit・`/tdd`）で補う。必須依存にはしない。lint・レビュー・汎用規約は `common-rules/` が実物
 - 重い合意形成も `planning` の grilling 内で完結させる
 
 ## 共通手順: 独立レビュー
 
 - 重大度: 完了条件を満たさない／壊れる = 高、設計・保守性の問題 = 中、好み・表記 = 低
 - 適用は重大度比例で自動: 高・中は適用、低は任意（残す場合は報告に明記）
-- 確認は、適用が不可逆な変更や方針変更を伴う場合だけ取る。観点は `review` と `common-principles/` が正規。pstack `/interrogate` があれば使ってよい
+- 確認は、適用が不可逆な変更や方針変更を伴う場合だけ取る。観点は `review` と `common-rules/` が正規。pstack `/interrogate` があれば使ってよい
 ```mermaid
 flowchart TD
     A["別エージェントへ差分と完了条件を渡す"] --> B["レビュー（正しさ・設計・テスト網羅・セキュリティ・範囲逸脱）"]
