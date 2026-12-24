@@ -2,12 +2,12 @@
 name: review
 description: >
   「レビューして」と言われたとき、および AGENTS.md 独立レビュー手順の実物。
-  観点は quality/rules/ を参照し、指摘のみで修正しない。lint は lint スキル。
+  観点は common-principles/ を参照し、指摘のみで修正しない。lint は lint スキル。
 ---
 
 # review
-- 観点の正規は `../../quality/rules/coding.md` と `../../quality/rules/test.md`。機械判定項目（`../../quality/rules/lint.md`）は観点に入れない
-- 好み設定があれば先に読む。好み設定に反する指摘はしない（優先順位は `../../quality/README.md`）
+- 観点の正規は `../../common-principles/coding.md` と `../../common-principles/test.md`。機械判定項目（`../../common-principles/lint.md`）は観点に入れない
+- 好み設定があれば先に読む。好み設定に反する指摘はしない（優先順位は `../../common-principles/README.md`）
 - 重大度と適用は AGENTS.md 独立レビュー手順に従う（高・中は自動適用、低は任意）
 - 産出者と検証者を分ける。自分が書いた差分は、別エージェントが使えない場合のみ着手前宣言のうえ自己検証する
 ```mermaid

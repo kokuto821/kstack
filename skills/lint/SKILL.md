@@ -2,11 +2,11 @@
 name: lint
 description: >
   「lint して」「lint 直して」と言われたとき、および coding の lint 分岐から呼ばれる。
-  既存 linter を実行し、機械判定項目（quality/rules/lint.md）の反映を確認する。レビューは review。
+  既存 linter を実行し、機械判定項目（common-principles/lint.md）の反映を確認する。レビューは review。
 ---
 
 # lint
-- 機械判定項目の正規は `../../quality/rules/lint.md`。好み設定があれば先に読む（優先順位は `../../quality/README.md`）
+- 機械判定項目の正規は `../../common-principles/lint.md`。好み設定があれば先に読む（優先順位は `../../common-principles/README.md`）
 - 修正は対象のエラー行のみ。範囲外の整形・リファクタを混ぜない
 - 規則を無効化する場合は理由をその場に記録する
 ```mermaid
